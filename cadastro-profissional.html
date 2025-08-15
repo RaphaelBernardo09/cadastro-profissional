@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProfisMatch - Cadastro de Profissionais</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center py-3">
+                <div class="flex items-center space-x-8">
+                    <div>
+                        <a href="C:\Users\betom\Desktop\Raphael Bernardo\ProfisMatch\Aba principal\index.html" class="text-2xl font-bold">
+                            <span class="text-[--primary]">Profis</span><span class="text-[--dark]">Match</span>
+                        </a>
+                    </div>
+                    <div class="hidden md:flex items-center space-x-8">
+                        <a href="index.html#services" class="nav-link text-[--dark] hover:text-[--primary]">Serviços</a>
+                        <a href="C:\Users\betom\Desktop\Raphael Bernardo\ProfisMatch\Aba principal\Como funciona\comofunciona.html" class="nav-link text-[--dark] hover:text-[--primary]">Como Funciona</a>
+                        <a href="index.html#services" class="nav-link text-[--dark] hover:text-[--primary]">Segurança</a>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button id="loginBtn" class="px-4 py-2 rounded-md text-[--dark] hover:text-[--primary]">
+                        Entrar
+                    </button>
+                    <button id="registerBtn" class="px-4 py-2 rounded-md bg-[--primary] text-white hover:bg-[--primary-dark] transition">
+                        Cadastre-se
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="bg-[--primary] text-white py-16 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Seja um Profissional ProfisMatch</h1>
+        <p class="text-xl max-w-2xl mx-auto">Conecte-se a milhares de clientes em busca dos seus serviços. Escolha o plano ideal para você!</p>
+    </section>
+
+    <section class="py-16 bg-[--light]" id="planos">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-[--dark]">Escolha seu Plano</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="plan-card bg-[--white] p-8 rounded-lg shadow-md text-center" data-plan="basico">
+                    <h3 class="text-2xl font-bold text-[--dark] mb-4">Plano Básico</h3>
+                    <p class="text-5xl font-bold text-[--primary] mb-4">R$0,99<span class="text-xl text-gray-600">/dia</span></p>
+                    <ul class="text-gray-700 text-left mx-auto max-w-xs space-y-2 mb-6">
+                        <li><i class="fas fa-check-circle text-[--secondary] mr-2"></i>Acesso a 5 orçamentos/mês</li>
+                        <li><i class="fas fa-check-circle text-[--secondary] mr-2"></i>Perfil profissional simples</li>
+                        <li><i class="fas fa-check-circle text-[--secondary] mr-2"></i>Suporte por email</li>
+                        <li class="text-gray-400 line-through"><i class="fas fa-times-circle text-gray-400 mr-2"></i>Destaque no site</li>
+                        <li class="text-gray-400 line-through"><i class="fas fa-times-circle text-gray-400 mr-2"></i>Link para portfólio</li>
+                    </ul>
+                    <button class="btn-primary px-8 py-3 text-white font-bold rounded-md w-full select-plan-btn" data-plan-name="Básico">Escolher Plano</button>
+                </div>
+
+                <div class="plan-card bg-[--white] p-8 rounded-lg shadow-md text-center border-2 border-[--primary] relative" data-plan="essencial">
+                    <span class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-[--secondary] text-white text-sm font-bold px-3 py-1 rounded-full">Mais Popular</span>
+                    <h3 class="text-2xl font-bold text-[--dark] mb-4">Plano Essencial</h3>
+                    <p class="text-5xl font-bold text-[--primary] mb-4">R$49,99<span class="text-xl text-gray-600">/mês</span></p>
+                    <ul class="text-gray-700 text-left mx-auto max-w-xs space-y-2 mb-6">
+                        <li><i class="fas fa-check-circle text-[--secondary] mr-2"></i>Acesso a 20 orçamentos/mês</li>
+                        <li><i class="fas fa-check-circle text-[--secondary] mr-2"></i>Perfil profissional completo</li>
+                        <li><i class="fas fa-check-circle text-[--secondary] mr-2"></i>Suporte prioritário</li>
+                        <li><i class="fas fa-check-circle text-[--secondary] mr-2"></i>Destaque moderado no site</li>
+                        <li><i class="fas fa-check-circle text-[--secondary] mr-2"></i>Link para portfólio</li>
+                    </ul>
+                    <button class="btn-primary px-8 py-3 text-white font-bold rounded-md w-full select-plan-btn" data-plan-name="Essencial">Escolher Plano</button>
+                </div>
+
+                <div class="plan-card bg-[--white] p-8 rounded-lg shadow-md text-center" data-plan="premium">
+                    <h3 class="text-2xl font-bold text-[--dark] mb-4">Plano Premium</h3>
+                    <p class="text-5xl font-bold text-[--primary] mb-4">R$499,99<span class="text-xl text-gray-600">/ano</span></p>
+                    <ul class="text-gray-700 text-left mx-auto max-w-xs space-y-2 mb-6">
+                        <li><i class="fas fa-check-circle text-[--secondary] mr-2"></i>Acesso ilimitado a orçamentos</li>
+                        <li><i class="fas fa-check-circle text-[--secondary] mr-2"></i>Perfil com destaque máximo</li>
+                        <li><i class="fas fa-check-circle text-[--secondary] mr-2"></i>Suporte VIP 24/7</li>
+                        <li><i class="fas fa-check-circle text-[--secondary] mr-2"></i>Link para portfólio e redes sociais</li>
+                        <li><i class="fas fa-check-circle text-[--secondary] mr-2"></i>Relatórios de desempenho</li>
+                    </ul>
+                    <button class="btn-primary px-8 py-3 text-white font-bold rounded-md w-full select-plan-btn" data-plan-name="Premium">Escolher Plano</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-[--white] hidden" id="cadastro-form-section">
+        <div class="max-w-3xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-8 text-[--dark]">Complete seu Cadastro</h2>
+            <p class="text-center text-gray-600 mb-8">Você escolheu o plano: <span id="selected-plan-display" class="font-bold text-[--primary]"></span>. Agora, preencha seus dados para começar!</p>
+            
+            <form class="bg-[--light] p-8 rounded-lg shadow-md" id="professional-registration-form">
+                <input type="hidden" id="selected-plan-input" name="plano">
+
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label for="nome" class="block text-[--dark] text-sm font-bold mb-2">Nome Completo</label>
+                        <input type="text" id="nome" name="nome" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="Seu nome completo" required>
+                    </div>
+                    <div>
+                        <label for="cpf" class="block text-[--dark] text-sm font-bold mb-2">CPF/CNPJ</label>
+                        <input type="text" id="cpf" name="cpf" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="000.000.000-00" required pattern="\d{3}\.\d{3}\.\d{3}-\d{2}">
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label for="email" class="block text-[--dark] text-sm font-bold mb-2">Email</label>
+                        <input type="email" id="email" name="email" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="seu.email@exemplo.com" required>
+                    </div>
+                    <div>
+                        <label for="telefone" class="block text-[--dark] text-sm font-bold mb-2">Telefone</label>
+                        <input type="tel" id="telefone" name="telefone" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="(XX) XXXXX-XXXX" required pattern="\(\d{2}\)\s\d{5}-\d{4}">
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label for="profissao" class="block text-[--dark] text-sm font-bold mb-2">Profissão/Especialidade</label>
+                        <input type="text" id="profissao" name="profissao" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="Ex: Eletricista, Diarista, Designer" required>
+                    </div>
+                    <div>
+                        <label for="area_atuacao" class="block text-[--dark] text-sm font-bold mb-2">Cidade/Estado de Atuação</label>
+                        <input type="text" id="area_atuacao" name="area_atuacao" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="Ex: São Paulo, SP" required>
+                    </div>
+                </div>
+
+                <div class="mb-6">
+                    <label for="sobre" class="block text-[--dark] text-sm font-bold mb-2">Sobre sua prestação de serviço / Breve Descrição</label>
+                    <textarea id="sobre" name="sobre" rows="4" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="Fale um pouco sobre sua experiência, diferenciais e o tipo de serviço que oferece."></textarea>
+                </div>
+
+                <div class="mb-6">
+                    <label for="experiencia" class="block text-[--dark] text-sm font-bold mb-2">Tempo de Experiência</label>
+                    <input type="number" id="experiencia" name="experiencia" min="0" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="Ex: 5">
+                </div>
+
+                <div class="mb-6">
+                    <label for="portfolio" class="block text-[--dark] text-sm font-bold mb-2">Link para Portfólio (Opcional)</label>
+                    <input type="url" id="portfolio" name="portfolio" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="Ex: https://seusite.com/portfolio">
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label for="senha" class="block text-[--dark] text-sm font-bold mb-2">Senha</label>
+                        <input type="password" id="senha" name="senha" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" required>
+                    </div>
+                    <div>
+                        <label for="confirmar_senha" class="block text-[--dark] text-sm font-bold mb-2">Confirmar Senha</label>
+                        <input type="password" id="confirmar_senha" name="confirmar_senha" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" required>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between">
+                    <button type="submit" class="btn-primary px-6 py-3 text-white font-bold rounded-md">
+                        Cadastrar
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-[--dark] text-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">ProfisMatch</h3>
+                    <p class="text-gray-400">Conectamos clientes aos melhores profissionais para qualquer serviço residencial ou comercial.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Serviços</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-[--white] transition">Limpeza</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-[--white] transition">Reformas</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-[--white] transition">Mudanças</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-[--white] transition">Montagem</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-[--white] transition">Consultoria</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Para Profissionais</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-[--white] transition">Como funciona</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-[--white] transition">Planos e preços</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-[--white] transition">Cadastre-se</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Ajuda e Suporte</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-[--white] transition">FAQ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-[--white] transition">Contato</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-[--white] transition">Termos de Uso</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-[--white] transition">Política de Privacidade</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center border-t border-gray-700 pt-8 mt-8">
+                <p class="text-gray-400">&copy; 2025 ProfisMatch. Todos os direitos reservados.</p>
+                <div class="flex justify-center space-x-6 mt-4">
+                    <a href="#" class="text-gray-400 hover:text-[--white] transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-[--white] transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-[--white] transition"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

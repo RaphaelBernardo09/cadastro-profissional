@@ -1,0 +1,59 @@
+:root {
+    --primary: #2D9CDB; /* Azul Royal */
+    --primary-dark: #2580B8; /* Um tom mais escuro do Azul Royal para hover */
+    --secondary: #27AE60; /* Verde Sucesso */
+    --dark: #2C3E50; /* Cinza Escuro (próximo do preto) */
+    --light: #ECF0F1; /* Cinza Claro */
+    --white: #FFFFFF; /* Branco */
+    --navy-blue: #001F3F; /* Azul Marinho para o degrade do banner */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--light);
+}
+
+.nav-link {
+    position: relative;
+}
+
+/* Animação de sublinhado para links da navegação */
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -2px;
+    left: 0;
+    background-color: var(--white); /* Pode ajustar para --primary ou --dark, dependendo do fundo */
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.plan-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    border: 2px solid transparent; /* Adicionado para borda padrão */
+}
+
+.plan-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.plan-card.selected {
+    border-color: var(--primary); /* Borda primária quando selecionado */
+    box-shadow: 0 0 0 4px rgba(45, 156, 219, 0.5); /* Anel de foco azul */
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-dark);
+}
